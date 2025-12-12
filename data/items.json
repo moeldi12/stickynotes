@@ -1,0 +1,72 @@
+[
+  {
+    "id": "i1",
+    "title": "Noise Cancelling Headphones",
+    "tags": ["audio", "travel", "productivity"],
+    "price": 199.99,
+    "rating": 4.6
+  },
+  {
+    "id": "i2",
+    "title": "Espresso Machine (Compact)",
+    "tags": ["kitchen", "coffee", "home"],
+    "price": 149.0,
+    "rating": 4.4
+  },
+  {
+    "id": "i3",
+    "title": "Running Shoes",
+    "tags": ["fitness", "outdoor", "health"],
+    "price": 89.0,
+    "rating": 4.3
+  },
+  {
+    "id": "i4",
+    "title": "Ergonomic Office Chair",
+    "tags": ["office", "health", "productivity"],
+    "price": 279.0,
+    "rating": 4.7
+  },
+  {
+    "id": "i5",
+    "title": "Cookbook: Quick & Healthy",
+    "tags": ["kitchen", "health", "home"],
+    "price": 24.99,
+    "rating": 4.2
+  },
+  {
+    "id": "i6",
+    "title": "Smartwatch",
+    "tags": ["fitness", "health", "wearables"],
+    "price": 129.0,
+    "rating": 4.1
+  },
+  {
+    "id": "i7",
+    "title": "Bluetooth Speaker",
+    "tags": ["audio", "home", "outdoor"],
+    "price": 59.99,
+    "rating": 4.0
+  },
+  {
+    "id": "i8",
+    "title": "Backpack (Laptop 15\")",
+    "tags": ["travel", "office", "productivity"],
+    "price": 69.0,
+    "rating": 4.5
+  },
+  {
+    "id": "i9",
+    "title": "Yoga Mat",
+    "tags": ["fitness", "health", "home"],
+    "price": 19.99,
+    "rating": 4.4
+  },
+  {
+    "id": "i10",
+    "title": "Kindle-style E-Reader",
+    "tags": ["reading", "travel", "productivity"],
+    "price": 109.0,
+    "rating": 4.6
+  }
+]
